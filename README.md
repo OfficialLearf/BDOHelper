@@ -19,11 +19,14 @@ A desktop companion app for **Black Desert Online** (EU), written in Kotlin with
 - Shows the success chance, expected number of attempts, and expected total cost
 - Costs use **live EU market prices** (Black Stones, Memory Fragments, Caphras, Cron Stones, etc.), with a fallback if the market API is unavailable
 - Supports multiple gear families (Sovereign, Edana, Kharazad, Preonne, Manos, Deboreka, and others), with optional Cron Stone usage
+  <img width="1161" height="694" alt="image" src="https://github.com/user-attachments/assets/b95baa98-3192-460e-9e79-633af98aab2c" />
+
 
 ### Boss timer
 - Weekly boss spawn schedule, browsable by day, with countdowns and a "next boss" indicator
 - Optional **Discord notifications** through a webhook: pick which bosses you want alerts for, and get a message shortly before each spawn
 - Weekly task checklist (resets Thursday)
+<img width="1186" height="775" alt="image" src="https://github.com/user-attachments/assets/c809ec3e-7588-4f9f-b74b-6bae862f40c0" />
 
 ### Planned
 - Node map
