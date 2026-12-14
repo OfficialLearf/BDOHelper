@@ -169,18 +169,15 @@ class EnhancementView(private val navigation: NavigationManager) {
     }
 
     private fun performCalculation() {
-        // CHANGED: Removed "analyzing" language
         resultArea.text = "🔄 Connecting to Market API...\nFetching live prices..."
 
         uiScope.launch {
             try {
                 val target = targetLevelComboBox.value
-                val previous = getPreviousLevel(target)
 
                 val result = calculator.calculate(
                     itemType = itemTypeComboBox.value,
                     item = itemComboBox.value ?: "Unknown",
-                    currentLevel = previous,
                     targetLevel = target,
                     failstacks = failstackField.text.toIntOrNull() ?: 0,
                     useCrons = useCronsCheckBox.isSelected
@@ -192,8 +189,4 @@ class EnhancementView(private val navigation: NavigationManager) {
         }
     }
 
-    private fun getPreviousLevel(target: String): String {
-        val index = extendedLevels.indexOf(target)
-        return if (index > 0) extendedLevels[index - 1] else "Base"
-    }
 }
