@@ -3,6 +3,9 @@
 A desktop companion app for **Black Desert Online** (EU), written in Kotlin with JavaFX. It bundles the small calculators and trackers a player otherwise keeps in browser tabs: recipe breakdowns, enhancement costs, and boss spawn alerts.
 
 > Personal project. Unofficial fan tool, not affiliated with or endorsed by Pearl Abyss.
+> 
+<img width="1199" height="827" alt="image" src="https://github.com/user-attachments/assets/40726a57-b8cf-4e83-ae58-bfe2bf0ba507" />
+
 
 ## Features
 
